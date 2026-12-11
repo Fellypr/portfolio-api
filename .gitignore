@@ -14,6 +14,7 @@ obj/
 .idea/
 
 # Local development settings and secrets
+appsettings.json
 appsettings.Development.json
 appsettings.*.local.json
 .env
@@ -54,6 +55,5 @@ packages/
 # OS files
 .DS_Store
 Thumbs.db
-appsettings.json
 
 
