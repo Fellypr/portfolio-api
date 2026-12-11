@@ -1,0 +1,44 @@
+# Git & editor metadata
+.git
+.gitignore
+.dockerignore
+.vs
+.vscode
+.idea
+.AGENTS
+.kombai
+
+# Build outputs
+**/bin/
+**/obj/
+TestResults/
+coverage/
+
+# Local settings, secrets, and certificates
+appsettings.json
+appsettings.Development.json
+appsettings.*.local.json
+Properties/launchSettings.json
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Logs and local databases
+*.log
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Docker and misc files
+Dockerfile*
+docker-compose*
+*.http
+*.md
+.DS_Store
+Thumbs.db
